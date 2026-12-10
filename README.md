@@ -1,16 +1,14 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**mschafie/mschafie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=C9B458&center=true&vCenter=true&multiline=true&repeat=false&width=650&height=90&lines=Hello+hello;I'm+Schafiee%2C+airport+host+%26+AI+student+%E2%98%86" alt="intro" />
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<pre>
+💼 BSC @ UWE Bristol
+💻  System programming languages • DevOps
+📖  Software architecture
+👾  Gaming • Code • Anime • Music
+</pre>
+
+</div>
